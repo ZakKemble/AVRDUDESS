@@ -18,9 +18,15 @@ Vous pouvez également glisser et déposer des fichiers ici</string>
 Utilisez cette option uniquement si vous souhaitez mettre à jour l'EEPROM.</string>
 		<string name="TOOLTIP_ERASEBOTH">Effacer les mémoires flash et EEPROM</string>
 		<string name="TOOLTIP_NOWRITE">Ne rien écrire, utilisé pour le débogage d'AVRDUDE</string>
-		<string name="TOOLTIP_LOWFUSE">Fusible de niveau Bas</string>
-		<string name="TOOLTIP_HIGHFUSE">Fusible de niveau Haut</string>
-		<string name="TOOLTIP_EXFUSE">Fusible de niveau Etendu</string>
+		<string name="TOOLTIP_LOWFUSE">Fusible de niveau Bas / Fuse byte 0</string>
+		<string name="TOOLTIP_HIGHFUSE">Fusible de niveau Haut / Fuse byte 1</string>
+		<string name="TOOLTIP_EXFUSE">Fusible de niveau Etendu / Fuse byte 2</string>
+		<string name="TOOLTIP_FUSE3">Fuse byte 3</string>
+		<string name="TOOLTIP_FUSE4">Fuse byte 4</string>
+		<string name="TOOLTIP_FUSE5">Fuse byte 5</string>
+		<string name="TOOLTIP_FUSE6">Fuse byte 6</string>
+		<string name="TOOLTIP_FUSE7">Fuse byte 7</string>
+		<string name="TOOLTIP_FUSE8">Fuse byte 8</string>
 		<string name="TOOLTIP_LOCKBITS">Bits de Verrouillage</string>
 		<string name="TOOLTIP_ONLYFLASH">Ecrire / Lire / Vérifier la mémoire Flash uniquement</string>
 		<string name="TOOLTIP_ONLYEEPROM">Ecrire / Lire / Vérifier l'EEPROM uniquement</string>
@@ -82,6 +88,15 @@ Utilisez cette option uniquement si vous souhaitez mettre à jour l'EEPROM.</str
 		<string name="READLFUSE">Lire le fusible de niveau bas</string>
 		<string name="READEFUSE">Lire le fusible de niveau étendu</string>
 		<string name="READFUSE">Read fuse</string>
+		<string name="READFUSE0">Read fuse byte 0</string>
+		<string name="READFUSE1">Read fuse byte 1</string>
+		<string name="READFUSE2">Read fuse byte 2</string>
+		<string name="READFUSE3">Read fuse byte 3</string>
+		<string name="READFUSE4">Read fuse byte 4</string>
+		<string name="READFUSE5">Read fuse byte 5</string>
+		<string name="READFUSE6">Read fuse byte 6</string>
+		<string name="READFUSE7">Read fuse byte 7</string>
+		<string name="READFUSE8">Read fuse byte 8</string>
 		<string name="READLOCKBITS">Bits de verrouillage en lecture</string>
 		<string name="NOSUPPORTEDFUSES">{0} does not have any supported fuses</string>
 		<string name="CONFIG_FILE_TOO_LARGE">Config file {0} is too large</string>

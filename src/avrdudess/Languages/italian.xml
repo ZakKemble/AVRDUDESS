@@ -18,9 +18,15 @@ Puoi anche fare copia e incolla qui</string>
 Usa questo se vuoi solo aggiornare l'EEPROM</string>
 		<string name="TOOLTIP_ERASEBOTH">Cancella entrambe flash ed EEPROM</string>
 		<string name="TOOLTIP_NOWRITE">Non scrivere nulla, usato per debuggare AVRDUDE</string>
-		<string name="TOOLTIP_LOWFUSE">Fuse basso</string>
-		<string name="TOOLTIP_HIGHFUSE">Fuse alto</string>
-		<string name="TOOLTIP_EXFUSE">Fuse esteso</string>
+		<string name="TOOLTIP_LOWFUSE">Fuse basso / Fuse byte 0</string>
+		<string name="TOOLTIP_HIGHFUSE">Fuse alto / Fuse byte 1</string>
+		<string name="TOOLTIP_EXFUSE">Fuse esteso / Fuse byte 2</string>
+		<string name="TOOLTIP_FUSE3">Fuse byte 3</string>
+		<string name="TOOLTIP_FUSE4">Fuse byte 4</string>
+		<string name="TOOLTIP_FUSE5">Fuse byte 5</string>
+		<string name="TOOLTIP_FUSE6">Fuse byte 6</string>
+		<string name="TOOLTIP_FUSE7">Fuse byte 7</string>
+		<string name="TOOLTIP_FUSE8">Fuse byte 8</string>
 		<string name="TOOLTIP_LOCKBITS">Bits di lock</string>
 		<string name="TOOLTIP_ONLYFLASH">Solamente scrivi/leggi/verifica flash</string>
 		<string name="TOOLTIP_ONLYEEPROM">Solamente scrivi/leggi/verifica EEPROM</string>
@@ -82,6 +88,15 @@ Usa questo se vuoi solo aggiornare l'EEPROM</string>
 		<string name="READLFUSE">Leggo fuse basso</string>
 		<string name="READEFUSE">Leggo fuse estesi</string>
 		<string name="READFUSE">Leggo fuse</string>
+		<string name="READFUSE0">Read fuse byte 0</string>
+		<string name="READFUSE1">Read fuse byte 1</string>
+		<string name="READFUSE2">Read fuse byte 2</string>
+		<string name="READFUSE3">Read fuse byte 3</string>
+		<string name="READFUSE4">Read fuse byte 4</string>
+		<string name="READFUSE5">Read fuse byte 5</string>
+		<string name="READFUSE6">Read fuse byte 6</string>
+		<string name="READFUSE7">Read fuse byte 7</string>
+		<string name="READFUSE8">Read fuse byte 8</string>
 		<string name="READLOCKBITS">Leggo lock bits</string>
 		<string name="NOSUPPORTEDFUSES">{0} non ha fuses supportati</string>
 		<string name="CONFIG_FILE_TOO_LARGE">Config file {0} is too large</string>

@@ -19,9 +19,15 @@ Húzza ide a feltölteni kívánt fájlt.</string>
 Használja ezt, ha csak az EEPROM -ot akarja írni.</string>
 		<string name="TOOLTIP_ERASEBOTH">FLASH és EEPROM törlése.</string>
 		<string name="TOOLTIP_NOWRITE">Ne írjon semmit! Az AVRDUDE hibakereséshez használatos.</string>
-		<string name="TOOLTIP_LOWFUSE">Alacsony FUSE bitek.</string>
-		<string name="TOOLTIP_HIGHFUSE">Magas FUSE bitek.</string>
-		<string name="TOOLTIP_EXFUSE">Kiterjesztett FUSE bitek.</string>
+		<string name="TOOLTIP_LOWFUSE">Alacsony FUSE bitek. / Fuse byte 0</string>
+		<string name="TOOLTIP_HIGHFUSE">Magas FUSE bitek. / Fuse byte 1</string>
+		<string name="TOOLTIP_EXFUSE">Kiterjesztett FUSE bitek. / Fuse byte 2</string>
+		<string name="TOOLTIP_FUSE3">Fuse byte 3</string>
+		<string name="TOOLTIP_FUSE4">Fuse byte 4</string>
+		<string name="TOOLTIP_FUSE5">Fuse byte 5</string>
+		<string name="TOOLTIP_FUSE6">Fuse byte 6</string>
+		<string name="TOOLTIP_FUSE7">Fuse byte 7</string>
+		<string name="TOOLTIP_FUSE8">Fuse byte 8</string>
 		<string name="TOOLTIP_LOCKBITS">LOCK bitek.</string>
 		<string name="TOOLTIP_ONLYFLASH">Csak a FLASH írása/olvasása/ellenőrzése.</string>
 		<string name="TOOLTIP_ONLYEEPROM">Csak az EEPROM írása/olvasása/ellenőrzése.</string>
@@ -83,6 +89,15 @@ Használja ezt, ha csak az EEPROM -ot akarja írni.</string>
 		<string name="READLFUSE">Alacsony FUSE bitek olvasása</string>
 		<string name="READEFUSE">Kiterjesztett FUSE bitek olvasása</string>
 		<string name="READFUSE">FUSE bitek olvasása</string>
+		<string name="READFUSE0">Read fuse byte 0</string>
+		<string name="READFUSE1">Read fuse byte 1</string>
+		<string name="READFUSE2">Read fuse byte 2</string>
+		<string name="READFUSE3">Read fuse byte 3</string>
+		<string name="READFUSE4">Read fuse byte 4</string>
+		<string name="READFUSE5">Read fuse byte 5</string>
+		<string name="READFUSE6">Read fuse byte 6</string>
+		<string name="READFUSE7">Read fuse byte 7</string>
+		<string name="READFUSE8">Read fuse byte 8</string>
 		<string name="READLOCKBITS">LOCK bitek olvasása</string>
 		<string name="NOSUPPORTEDFUSES">{0} nincsenek támogatott biztosíték bitjei.</string>
 		<string name="CONFIG_FILE_TOO_LARGE">Config file {0} is too large</string>

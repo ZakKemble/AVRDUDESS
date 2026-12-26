@@ -18,9 +18,15 @@
 如只想更新EEPROM 請選擇此項</string>
 		<string name="TOOLTIP_ERASEBOTH">擦除Flash和EEPROM</string>
 		<string name="TOOLTIP_NOWRITE">不要寫入, 用於偵錯AVRDUDE</string>
-		<string name="TOOLTIP_LOWFUSE">低熔絲位</string>
-		<string name="TOOLTIP_HIGHFUSE">高熔絲位</string>
-		<string name="TOOLTIP_EXFUSE">擴展熔絲位</string>
+		<string name="TOOLTIP_LOWFUSE">低熔絲位 / Fuse byte 0</string>
+		<string name="TOOLTIP_HIGHFUSE">高熔絲位 / Fuse byte 1</string>
+		<string name="TOOLTIP_EXFUSE">擴展熔絲位 / Fuse byte 2</string>
+		<string name="TOOLTIP_FUSE3">Fuse byte 3</string>
+		<string name="TOOLTIP_FUSE4">Fuse byte 4</string>
+		<string name="TOOLTIP_FUSE5">Fuse byte 5</string>
+		<string name="TOOLTIP_FUSE6">Fuse byte 6</string>
+		<string name="TOOLTIP_FUSE7">Fuse byte 7</string>
+		<string name="TOOLTIP_FUSE8">Fuse byte 8</string>
 		<string name="TOOLTIP_LOCKBITS">加密位</string>
 		<string name="TOOLTIP_ONLYFLASH">只寫入/讀取/核對Flash</string>
 		<string name="TOOLTIP_ONLYEEPROM">只寫入/讀取/核對EEPROM</string>
@@ -82,6 +88,15 @@
 		<string name="READLFUSE">讀取低熔絲位</string>
 		<string name="READEFUSE">讀取擴展熔絲位</string>
 		<string name="READFUSE">讀取熔絲位</string>
+		<string name="READFUSE0">Read fuse byte 0</string>
+		<string name="READFUSE1">Read fuse byte 1</string>
+		<string name="READFUSE2">Read fuse byte 2</string>
+		<string name="READFUSE3">Read fuse byte 3</string>
+		<string name="READFUSE4">Read fuse byte 4</string>
+		<string name="READFUSE5">Read fuse byte 5</string>
+		<string name="READFUSE6">Read fuse byte 6</string>
+		<string name="READFUSE7">Read fuse byte 7</string>
+		<string name="READFUSE8">Read fuse byte 8</string>
 		<string name="READLOCKBITS">讀取加密位</string>
 		<string name="NOSUPPORTEDFUSES">{0} 沒有任何受支援的熔絲位</string>
 		<string name="CONFIG_FILE_TOO_LARGE">Config file {0} is too large</string>

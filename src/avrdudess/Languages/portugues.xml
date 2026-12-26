@@ -18,9 +18,15 @@ Você também pode arrastar e soltar arquivos aqui</string>
 Use-o se quiser apenas atualizar a EEPROM</string>
 		<string name="TOOLTIP_ERASEBOTH">Apagar flash e EEPROM</string>
 		<string name="TOOLTIP_NOWRITE">Não Gravar nada, usado para depurar AVRDUDE</string>
-		<string name="TOOLTIP_LOWFUSE">Low fuse</string>
-		<string name="TOOLTIP_HIGHFUSE">High fuse</string>
-		<string name="TOOLTIP_EXFUSE">fuse Estendido</string>
+		<string name="TOOLTIP_LOWFUSE">Low fuse / Fuse byte 0</string>
+		<string name="TOOLTIP_HIGHFUSE">High fuse / Fuse byte 1</string>
+		<string name="TOOLTIP_EXFUSE">fuse Estendido / Fuse byte 2</string>
+		<string name="TOOLTIP_FUSE3">Fuse byte 3</string>
+		<string name="TOOLTIP_FUSE4">Fuse byte 4</string>
+		<string name="TOOLTIP_FUSE5">Fuse byte 5</string>
+		<string name="TOOLTIP_FUSE6">Fuse byte 6</string>
+		<string name="TOOLTIP_FUSE7">Fuse byte 7</string>
+		<string name="TOOLTIP_FUSE8">Fuse byte 8</string>
 		<string name="TOOLTIP_LOCKBITS">Lock bits</string>
 		<string name="TOOLTIP_ONLYFLASH">Apenas gravar/ler/verificar flash</string>
 		<string name="TOOLTIP_ONLYEEPROM">Apenas gravar/ler/verificar EEPROM</string>
@@ -83,6 +89,15 @@ de flash (-D)</string>
 		<string name="READLFUSE">Ler low fuse</string>
 		<string name="READEFUSE">Ler fuse estendido</string>
 		<string name="READFUSE">Ler fuse</string>
+		<string name="READFUSE0">Read fuse byte 0</string>
+		<string name="READFUSE1">Read fuse byte 1</string>
+		<string name="READFUSE2">Read fuse byte 2</string>
+		<string name="READFUSE3">Read fuse byte 3</string>
+		<string name="READFUSE4">Read fuse byte 4</string>
+		<string name="READFUSE5">Read fuse byte 5</string>
+		<string name="READFUSE6">Read fuse byte 6</string>
+		<string name="READFUSE7">Read fuse byte 7</string>
+		<string name="READFUSE8">Read fuse byte 8</string>
 		<string name="READLOCKBITS">Ler lock bits</string>
 		<string name="NOSUPPORTEDFUSES">{0} não tem nenhum Fuse suportado</string>
 		<string name="CONFIG_FILE_TOO_LARGE">Config file {0} is too large</string>

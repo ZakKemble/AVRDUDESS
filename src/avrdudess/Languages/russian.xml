@@ -18,9 +18,15 @@
 Используйте, если вы хотите обновить только EEPROM</string>
 		<string name="TOOLTIP_ERASEBOTH">Удалить флэш-память и EEPROM</string>
 		<string name="TOOLTIP_NOWRITE">Ничего не записывать в МК, используется для отладки AVRDUDE</string>
-		<string name="TOOLTIP_LOWFUSE">LOW (младшие) биты</string>
-		<string name="TOOLTIP_HIGHFUSE">HIGH (старшие) биты</string>
-		<string name="TOOLTIP_EXFUSE">EXTENDED (дополнительные, расширенные) биты</string>
+		<string name="TOOLTIP_LOWFUSE">LOW (младшие) биты / Fuse byte 0</string>
+		<string name="TOOLTIP_HIGHFUSE">HIGH (старшие) биты / Fuse byte 1</string>
+		<string name="TOOLTIP_EXFUSE">EXTENDED (дополнительные, расширенные) биты / Fuse byte 2</string>
+		<string name="TOOLTIP_FUSE3">Fuse byte 3</string>
+		<string name="TOOLTIP_FUSE4">Fuse byte 4</string>
+		<string name="TOOLTIP_FUSE5">Fuse byte 5</string>
+		<string name="TOOLTIP_FUSE6">Fuse byte 6</string>
+		<string name="TOOLTIP_FUSE7">Fuse byte 7</string>
+		<string name="TOOLTIP_FUSE8">Fuse byte 8</string>
 		<string name="TOOLTIP_LOCKBITS">LOCK биты (блокировки)</string>
 		<string name="TOOLTIP_ONLYFLASH">Запись/чтение/проверка только флэш-памяти</string>
 		<string name="TOOLTIP_ONLYEEPROM">Запись/чтение/проверка только EEPROM памяти</string>
@@ -82,6 +88,15 @@
 		<string name="READLFUSE">Чтение LOW (младших) битов</string>
 		<string name="READEFUSE">Чтение EXT (расширенных) битов</string>
 		<string name="READFUSE">Прочитать фьюзы</string>
+		<string name="READFUSE0">Read fuse byte 0</string>
+		<string name="READFUSE1">Read fuse byte 1</string>
+		<string name="READFUSE2">Read fuse byte 2</string>
+		<string name="READFUSE3">Read fuse byte 3</string>
+		<string name="READFUSE4">Read fuse byte 4</string>
+		<string name="READFUSE5">Read fuse byte 5</string>
+		<string name="READFUSE6">Read fuse byte 6</string>
+		<string name="READFUSE7">Read fuse byte 7</string>
+		<string name="READFUSE8">Read fuse byte 8</string>
 		<string name="READLOCKBITS">Чтение LOCK битов</string>
 		<string name="NOSUPPORTEDFUSES">{0} не имеет поддерживаемых фьюзов</string>
 		<string name="CONFIG_FILE_TOO_LARGE">Config file {0} is too large</string>

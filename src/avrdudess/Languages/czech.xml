@@ -23,9 +23,15 @@ Zde můžete také přetahovat soubory</string>
 Toto použijte, pokud chcete aktualizovat pouze EEPROM paměť</string>
 		<string name="TOOLTIP_ERASEBOTH">Vymazat FLASH paměť i EEPROM paměť</string>
 		<string name="TOOLTIP_NOWRITE">Nic nezapisovat, používá se pro ladění v AVRDUDE</string>
-		<string name="TOOLTIP_LOWFUSE">LOW pojistka</string>
-		<string name="TOOLTIP_HIGHFUSE">HIGH pojistka</string>
-		<string name="TOOLTIP_EXFUSE">EXTEND pojistka</string>
+		<string name="TOOLTIP_LOWFUSE">LOW pojistka / Fuse byte 0</string>
+		<string name="TOOLTIP_HIGHFUSE">HIGH pojistka / Fuse byte 1</string>
+		<string name="TOOLTIP_EXFUSE">EXTEND pojistka / Fuse byte 2</string>
+		<string name="TOOLTIP_FUSE3">Fuse byte 3</string>
+		<string name="TOOLTIP_FUSE4">Fuse byte 4</string>
+		<string name="TOOLTIP_FUSE5">Fuse byte 5</string>
+		<string name="TOOLTIP_FUSE6">Fuse byte 6</string>
+		<string name="TOOLTIP_FUSE7">Fuse byte 7</string>
+		<string name="TOOLTIP_FUSE8">Fuse byte 8</string>
 		<string name="TOOLTIP_LOCKBITS">Uzamykací bity</string>
 		<string name="TOOLTIP_ONLYFLASH">Zapisovat/číst/ověřovat jenom FLASH paměť</string>
 		<string name="TOOLTIP_ONLYEEPROM">Zapisovat/číst/ověřovat jenom EEPROM paměť</string>
@@ -87,6 +93,15 @@ Toto použijte, pokud chcete aktualizovat pouze EEPROM paměť</string>
 		<string name="READLFUSE">Čtení pojistky LOW</string>
 		<string name="READEFUSE">Čtení pojistky EXTENDED</string>
 		<string name="READFUSE">Číst pojistky</string>
+		<string name="READFUSE0">Read fuse byte 0</string>
+		<string name="READFUSE1">Read fuse byte 1</string>
+		<string name="READFUSE2">Read fuse byte 2</string>
+		<string name="READFUSE3">Read fuse byte 3</string>
+		<string name="READFUSE4">Read fuse byte 4</string>
+		<string name="READFUSE5">Read fuse byte 5</string>
+		<string name="READFUSE6">Read fuse byte 6</string>
+		<string name="READFUSE7">Read fuse byte 7</string>
+		<string name="READFUSE8">Read fuse byte 8</string>
 		<string name="READLOCKBITS">Číst uzamykací bity</string>
 		<string name="NOSUPPORTEDFUSES">{0} nemá žádné podporované pojistky</string>
 		<string name="CONFIG_FILE_TOO_LARGE">Konfigurační soubor {0} je moc velký</string>

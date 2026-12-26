@@ -79,12 +79,12 @@
             this.btnFlashBrowse = new System.Windows.Forms.Button();
             this.label11 = new System.Windows.Forms.Label();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
-            this.label13 = new System.Windows.Forms.Label();
-            this.label17 = new System.Windows.Forms.Label();
-            this.label18 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
+            this.lblFuse8 = new System.Windows.Forms.Label();
+            this.lblFuse6 = new System.Windows.Forms.Label();
+            this.lblFuse7 = new System.Windows.Forms.Label();
+            this.lblFuse5 = new System.Windows.Forms.Label();
+            this.lblFuse3 = new System.Windows.Forms.Label();
+            this.lblFuse4 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.btnWriteLock = new System.Windows.Forms.Button();
             this.btnWriteFuses = new System.Windows.Forms.Button();
@@ -92,10 +92,10 @@
             this.cbSetLock = new System.Windows.Forms.CheckBox();
             this.cbSetFuses = new System.Windows.Forms.CheckBox();
             this.btnReadLock = new System.Windows.Forms.Button();
-            this.label10 = new System.Windows.Forms.Label();
+            this.lblFuseE = new System.Windows.Forms.Label();
             this.txtLock = new System.Windows.Forms.TextBox();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
+            this.lblFuseL = new System.Windows.Forms.Label();
+            this.lblFuseH = new System.Windows.Forms.Label();
             this.btnReadFuses = new System.Windows.Forms.Button();
             this.groupBox5 = new System.Windows.Forms.GroupBox();
             this.label7 = new System.Windows.Forms.Label();
@@ -191,7 +191,7 @@
             // btnProgram
             // 
             this.btnProgram.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnProgram.Location = new System.Drawing.Point(18, 420);
+            this.btnProgram.Location = new System.Drawing.Point(12, 420);
             this.btnProgram.Name = "btnProgram";
             this.btnProgram.Size = new System.Drawing.Size(176, 23);
             this.btnProgram.TabIndex = 40;
@@ -412,10 +412,10 @@
             this.txtCmdLine.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtCmdLine.Font = new System.Drawing.Font("Consolas", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtCmdLine.Location = new System.Drawing.Point(18, 449);
+            this.txtCmdLine.Location = new System.Drawing.Point(12, 449);
             this.txtCmdLine.Name = "txtCmdLine";
             this.txtCmdLine.ReadOnly = true;
-            this.txtCmdLine.Size = new System.Drawing.Size(606, 20);
+            this.txtCmdLine.Size = new System.Drawing.Size(620, 20);
             this.txtCmdLine.TabIndex = 44;
             this.txtCmdLine.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txt_KeyDown);
             // 
@@ -669,12 +669,12 @@
             // 
             this.groupBox4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.groupBox4.Controls.Add(this.label13);
-            this.groupBox4.Controls.Add(this.label17);
-            this.groupBox4.Controls.Add(this.label18);
-            this.groupBox4.Controls.Add(this.label4);
-            this.groupBox4.Controls.Add(this.label5);
-            this.groupBox4.Controls.Add(this.label12);
+            this.groupBox4.Controls.Add(this.lblFuse8);
+            this.groupBox4.Controls.Add(this.lblFuse6);
+            this.groupBox4.Controls.Add(this.lblFuse7);
+            this.groupBox4.Controls.Add(this.lblFuse5);
+            this.groupBox4.Controls.Add(this.lblFuse3);
+            this.groupBox4.Controls.Add(this.lblFuse4);
             this.groupBox4.Controls.Add(this.label1);
             this.groupBox4.Controls.Add(this.btnWriteLock);
             this.groupBox4.Controls.Add(this.btnWriteFuses);
@@ -682,10 +682,10 @@
             this.groupBox4.Controls.Add(this.cbSetLock);
             this.groupBox4.Controls.Add(this.cbSetFuses);
             this.groupBox4.Controls.Add(this.btnReadLock);
-            this.groupBox4.Controls.Add(this.label10);
+            this.groupBox4.Controls.Add(this.lblFuseE);
             this.groupBox4.Controls.Add(this.txtLock);
-            this.groupBox4.Controls.Add(this.label9);
-            this.groupBox4.Controls.Add(this.label8);
+            this.groupBox4.Controls.Add(this.lblFuseL);
+            this.groupBox4.Controls.Add(this.lblFuseH);
             this.groupBox4.Controls.Add(this.btnReadFuses);
             this.groupBox4.Controls.Add(this.linkLabel1);
             this.groupBox4.Controls.Add(this.txtLFuse);
@@ -704,59 +704,59 @@
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "_GRP_FUSELOCK";
             // 
-            // label13
+            // lblFuse8
             // 
-            this.label13.AutoSize = true;
-            this.label13.Location = new System.Drawing.Point(119, 71);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(13, 13);
-            this.label13.TabIndex = 66;
-            this.label13.Text = "8";
+            this.lblFuse8.AutoSize = true;
+            this.lblFuse8.Location = new System.Drawing.Point(119, 71);
+            this.lblFuse8.Name = "lblFuse8";
+            this.lblFuse8.Size = new System.Drawing.Size(13, 13);
+            this.lblFuse8.TabIndex = 66;
+            this.lblFuse8.Text = "8";
             // 
-            // label17
+            // lblFuse6
             // 
-            this.label17.AutoSize = true;
-            this.label17.Location = new System.Drawing.Point(5, 71);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(13, 13);
-            this.label17.TabIndex = 65;
-            this.label17.Text = "6";
+            this.lblFuse6.AutoSize = true;
+            this.lblFuse6.Location = new System.Drawing.Point(5, 71);
+            this.lblFuse6.Name = "lblFuse6";
+            this.lblFuse6.Size = new System.Drawing.Size(13, 13);
+            this.lblFuse6.TabIndex = 65;
+            this.lblFuse6.Text = "6";
             // 
-            // label18
+            // lblFuse7
             // 
-            this.label18.AutoSize = true;
-            this.label18.Location = new System.Drawing.Point(62, 71);
-            this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(13, 13);
-            this.label18.TabIndex = 64;
-            this.label18.Text = "7";
+            this.lblFuse7.AutoSize = true;
+            this.lblFuse7.Location = new System.Drawing.Point(62, 71);
+            this.lblFuse7.Name = "lblFuse7";
+            this.lblFuse7.Size = new System.Drawing.Size(13, 13);
+            this.lblFuse7.TabIndex = 64;
+            this.lblFuse7.Text = "7";
             // 
-            // label4
+            // lblFuse5
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(119, 45);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(13, 13);
-            this.label4.TabIndex = 60;
-            this.label4.Text = "5";
+            this.lblFuse5.AutoSize = true;
+            this.lblFuse5.Location = new System.Drawing.Point(119, 45);
+            this.lblFuse5.Name = "lblFuse5";
+            this.lblFuse5.Size = new System.Drawing.Size(13, 13);
+            this.lblFuse5.TabIndex = 60;
+            this.lblFuse5.Text = "5";
             // 
-            // label5
+            // lblFuse3
             // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(5, 45);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(13, 13);
-            this.label5.TabIndex = 59;
-            this.label5.Text = "3";
+            this.lblFuse3.AutoSize = true;
+            this.lblFuse3.Location = new System.Drawing.Point(5, 45);
+            this.lblFuse3.Name = "lblFuse3";
+            this.lblFuse3.Size = new System.Drawing.Size(13, 13);
+            this.lblFuse3.TabIndex = 59;
+            this.lblFuse3.Text = "3";
             // 
-            // label12
+            // lblFuse4
             // 
-            this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(62, 45);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(13, 13);
-            this.label12.TabIndex = 58;
-            this.label12.Text = "4";
+            this.lblFuse4.AutoSize = true;
+            this.lblFuse4.Location = new System.Drawing.Point(62, 45);
+            this.lblFuse4.Name = "lblFuse4";
+            this.lblFuse4.Size = new System.Drawing.Size(13, 13);
+            this.lblFuse4.TabIndex = 58;
+            this.lblFuse4.Text = "4";
             // 
             // label1
             // 
@@ -779,9 +779,9 @@
             // 
             // btnWriteFuses
             // 
-            this.btnWriteFuses.Location = new System.Drawing.Point(93, 94);
+            this.btnWriteFuses.Location = new System.Drawing.Point(95, 94);
             this.btnWriteFuses.Name = "btnWriteFuses";
-            this.btnWriteFuses.Size = new System.Drawing.Size(81, 23);
+            this.btnWriteFuses.Size = new System.Drawing.Size(82, 23);
             this.btnWriteFuses.TabIndex = 10;
             this.btnWriteFuses.Text = "_WRITE";
             this.btnWriteFuses.UseVisualStyleBackColor = true;
@@ -829,14 +829,14 @@
             this.btnReadLock.UseVisualStyleBackColor = true;
             this.btnReadLock.Click += new System.EventHandler(this.btnReadLock_Click);
             // 
-            // label10
+            // lblFuseE
             // 
-            this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(119, 19);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(14, 13);
-            this.label10.TabIndex = 32;
-            this.label10.Text = "E";
+            this.lblFuseE.AutoSize = true;
+            this.lblFuseE.Location = new System.Drawing.Point(119, 19);
+            this.lblFuseE.Name = "lblFuseE";
+            this.lblFuseE.Size = new System.Drawing.Size(14, 13);
+            this.lblFuseE.TabIndex = 32;
+            this.lblFuseE.Text = "E";
             // 
             // txtLock
             // 
@@ -847,29 +847,29 @@
             this.txtLock.Tag = "";
             this.txtLock.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtHex_KeyPress);
             // 
-            // label9
+            // lblFuseL
             // 
-            this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(5, 19);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(13, 13);
-            this.label9.TabIndex = 32;
-            this.label9.Text = "L";
+            this.lblFuseL.AutoSize = true;
+            this.lblFuseL.Location = new System.Drawing.Point(5, 19);
+            this.lblFuseL.Name = "lblFuseL";
+            this.lblFuseL.Size = new System.Drawing.Size(13, 13);
+            this.lblFuseL.TabIndex = 32;
+            this.lblFuseL.Text = "L";
             // 
-            // label8
+            // lblFuseH
             // 
-            this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(62, 19);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(15, 13);
-            this.label8.TabIndex = 31;
-            this.label8.Text = "H";
+            this.lblFuseH.AutoSize = true;
+            this.lblFuseH.Location = new System.Drawing.Point(62, 19);
+            this.lblFuseH.Name = "lblFuseH";
+            this.lblFuseH.Size = new System.Drawing.Size(15, 13);
+            this.lblFuseH.TabIndex = 31;
+            this.lblFuseH.Text = "H";
             // 
             // btnReadFuses
             // 
             this.btnReadFuses.Location = new System.Drawing.Point(6, 94);
             this.btnReadFuses.Name = "btnReadFuses";
-            this.btnReadFuses.Size = new System.Drawing.Size(81, 23);
+            this.btnReadFuses.Size = new System.Drawing.Size(82, 23);
             this.btnReadFuses.TabIndex = 9;
             this.btnReadFuses.Text = "_READ";
             this.btnReadFuses.UseVisualStyleBackColor = true;
@@ -944,7 +944,7 @@
             // btnAbout
             // 
             this.btnAbout.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnAbout.Location = new System.Drawing.Point(598, 420);
+            this.btnAbout.Location = new System.Drawing.Point(606, 420);
             this.btnAbout.Name = "btnAbout";
             this.btnAbout.Size = new System.Drawing.Size(26, 23);
             this.btnAbout.TabIndex = 43;
@@ -955,7 +955,7 @@
             // btnForceStop
             // 
             this.btnForceStop.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnForceStop.Location = new System.Drawing.Point(200, 420);
+            this.btnForceStop.Location = new System.Drawing.Point(194, 420);
             this.btnForceStop.Name = "btnForceStop";
             this.btnForceStop.Size = new System.Drawing.Size(75, 23);
             this.btnForceStop.TabIndex = 41;
@@ -981,7 +981,7 @@
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtAdditional.Location = new System.Drawing.Point(6, 19);
             this.txtAdditional.Name = "txtAdditional";
-            this.txtAdditional.Size = new System.Drawing.Size(417, 20);
+            this.txtAdditional.Size = new System.Drawing.Size(419, 20);
             this.txtAdditional.TabIndex = 0;
             // 
             // statusBar1
@@ -998,13 +998,13 @@
             // tssStatus
             // 
             this.tssStatus.Name = "tssStatus";
-            this.tssStatus.Size = new System.Drawing.Size(88, 17);
+            this.tssStatus.Size = new System.Drawing.Size(86, 17);
             this.tssStatus.Text = "_STATUSREADY";
             // 
             // toolStripStatusLabel1
             // 
             this.toolStripStatusLabel1.Name = "toolStripStatusLabel1";
-            this.toolStripStatusLabel1.Size = new System.Drawing.Size(525, 17);
+            this.toolStripStatusLabel1.Size = new System.Drawing.Size(527, 17);
             this.toolStripStatusLabel1.Spring = true;
             // 
             // tssTooltip
@@ -1122,7 +1122,7 @@
             // btnOptions
             // 
             this.btnOptions.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnOptions.Location = new System.Drawing.Point(517, 420);
+            this.btnOptions.Location = new System.Drawing.Point(525, 420);
             this.btnOptions.Name = "btnOptions";
             this.btnOptions.Size = new System.Drawing.Size(75, 23);
             this.btnOptions.TabIndex = 42;
@@ -1143,7 +1143,7 @@
             this.rtxtConsole.Name = "rtxtConsole";
             this.rtxtConsole.ReadOnly = true;
             this.rtxtConsole.ScrollBars = System.Windows.Forms.RichTextBoxScrollBars.ForcedVertical;
-            this.rtxtConsole.Size = new System.Drawing.Size(618, 158);
+            this.rtxtConsole.Size = new System.Drawing.Size(620, 158);
             this.rtxtConsole.TabIndex = 13;
             this.rtxtConsole.Text = "";
             this.rtxtConsole.WordWrap = false;
@@ -1261,9 +1261,9 @@
         private System.Windows.Forms.GroupBox groupBox4;
         private System.Windows.Forms.GroupBox groupBox5;
         private System.Windows.Forms.Button btnReadFuses;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label lblFuseE;
+        private System.Windows.Forms.Label lblFuseL;
+        private System.Windows.Forms.Label lblFuseH;
         private System.Windows.Forms.GroupBox gbFlashFile;
         private System.Windows.Forms.Panel pFlashOp;
         private System.Windows.Forms.RadioButton rbFlashOpVerify;
@@ -1329,12 +1329,12 @@
         private System.Windows.Forms.SaveFileDialog saveFileDialog1;
         private System.Windows.Forms.Label lblSig;
         private System.Windows.Forms.SplitContainer splitContainer1;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Label label12;
-        private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.Label label17;
-        private System.Windows.Forms.Label label18;
+        private System.Windows.Forms.Label lblFuse5;
+        private System.Windows.Forms.Label lblFuse3;
+        private System.Windows.Forms.Label lblFuse4;
+        private System.Windows.Forms.Label lblFuse8;
+        private System.Windows.Forms.Label lblFuse6;
+        private System.Windows.Forms.Label lblFuse7;
     }
 }
 

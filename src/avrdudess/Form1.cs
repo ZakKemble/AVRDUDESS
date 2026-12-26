@@ -232,6 +232,24 @@ namespace avrdudess
             set { txtEFuse.Text = value; }
         }
 
+        public string fuse0
+        {
+            get { return txtLFuse.Text; }
+            set { txtLFuse.Text = value; }
+        }
+
+        public string fuse1
+        {
+            get { return txtHFuse.Text; }
+            set { txtHFuse.Text = value; }
+        }
+
+        public string fuse2
+        {
+            get { return txtEFuse.Text; }
+            set { txtEFuse.Text = value; }
+        }
+
         public string fuse3
         {
             get { return txtFuse3.Text; }
@@ -917,6 +935,56 @@ namespace avrdudess
                 txtFuse6.Enabled = mcu.memoryTypes.Contains("fuse6");
                 txtFuse7.Enabled = mcu.memoryTypes.Contains("fuse7");
                 txtFuse8.Enabled = mcu.memoryTypes.Contains("fuse8");
+
+                if (mcu.memoryTypes.Contains("lfuse") || mcu.memoryTypes.Contains("fuse"))
+                    lblFuseL.Text = "L";
+                else if (mcu.memoryTypes.Contains("fuse0"))
+                    lblFuseL.Text = "0";
+                else
+                    lblFuseL.Text = "-";
+
+                if (mcu.memoryTypes.Contains("hfuse"))
+                    lblFuseH.Text = "H";
+                else if (mcu.memoryTypes.Contains("fuse1"))
+                    lblFuseH.Text = "1";
+                else
+                    lblFuseH.Text = "-";
+
+                if (mcu.memoryTypes.Contains("efuse"))
+                    lblFuseE.Text = "E";
+                else if (mcu.memoryTypes.Contains("fuse2"))
+                    lblFuseE.Text = "2";
+                else
+                    lblFuseE.Text = "-";
+
+                lblFuse3.Text = txtFuse3.Enabled ? "3" : "-";
+                lblFuse4.Text = txtFuse4.Enabled ? "4" : "-";
+                lblFuse5.Text = txtFuse5.Enabled ? "5" : "-";
+                lblFuse6.Text = txtFuse6.Enabled ? "6" : "-";
+                lblFuse7.Text = txtFuse7.Enabled ? "7" : "-";
+                lblFuse8.Text = txtFuse8.Enabled ? "8" : "-";
+            }
+            else
+            {
+                txtLFuse.Enabled = false;
+                txtHFuse.Enabled = false;
+                txtEFuse.Enabled = false;
+                txtFuse3.Enabled = false;
+                txtFuse4.Enabled = false;
+                txtFuse5.Enabled = false;
+                txtFuse6.Enabled = false;
+                txtFuse7.Enabled = false;
+                txtFuse8.Enabled = false;
+
+                lblFuseL.Text = "-";
+                lblFuseH.Text = "-";
+                lblFuseE.Text = "-";
+                lblFuse3.Text = "-";
+                lblFuse4.Text = "-";
+                lblFuse5.Text = "-";
+                lblFuse6.Text = "-";
+                lblFuse7.Text = "-";
+                lblFuse8.Text = "-";
             }
         }
 

@@ -195,11 +195,11 @@ namespace avrdudess
                 if (mcu.memoryTypes.Contains("fuse"))
                     makeWriteFuseLock(Avrdude.FuseLockType.Fuse, mainForm.lowFuse);
                 if (mcu.memoryTypes.Contains("fuse0"))
-                    makeWriteFuseLock(Avrdude.FuseLockType.Fuse0, mainForm.lowFuse);
+                    makeWriteFuseLock(Avrdude.FuseLockType.Fuse0, mainForm.fuse0);
                 if (mcu.memoryTypes.Contains("fuse1"))
-                    makeWriteFuseLock(Avrdude.FuseLockType.Fuse1, mainForm.highFuse);
+                    makeWriteFuseLock(Avrdude.FuseLockType.Fuse1, mainForm.fuse1);
                 if (mcu.memoryTypes.Contains("fuse2"))
-                    makeWriteFuseLock(Avrdude.FuseLockType.Fuse2, mainForm.exFuse);
+                    makeWriteFuseLock(Avrdude.FuseLockType.Fuse2, mainForm.fuse2);
                 if (mcu.memoryTypes.Contains("fuse3"))
                     makeWriteFuseLock(Avrdude.FuseLockType.Fuse3, mainForm.fuse3);
                 if (mcu.memoryTypes.Contains("fuse4"))
